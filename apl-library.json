@@ -1,20 +1,20 @@
 {
-  "name": "marshmallow_jsonapi",
-  "package": "marshmallow-jsonapi",
-  "version": "1.0.0",
-  "title": "مكتبة marshmallow_jsonapi — مكتبة marshmallow_jsonapi للغة APL للغة APL",
-  "description": "مكتبة marshmallow_jsonapi للغة APL. كلمات عربية للغة APL تلف حزمة marshmallow_jsonapi.",
-  "entry": "marshmallow_jsonapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "marshmallow-jsonapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "marshmallow_jsonapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-marshmallow_jsonapi"
+ "name": "marshmallow_jsonapi",
+ "package": "marshmallow-jsonapi",
+ "version": "1.0.0",
+ "title": "مكتبة marshmallow_jsonapi للغة APL",
+ "description": "مكتبة marshmallow_jsonapi للغة APL. كلمات عربية للغة APL تلف حزمة marshmallow_jsonapi.",
+ "entry": "marshmallow_jsonapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "marshmallow-jsonapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "marshmallow_jsonapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-marshmallow_jsonapi"
 }
