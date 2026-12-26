@@ -3,7 +3,7 @@
   "package": "marshmallow-jsonapi",
   "version": "1.0.0",
   "title": "مكتبة marshmallow_jsonapi للغة APL",
-  "description": "مكتبة marshmallow_jsonapi للغة APL. كلمات عربية للغة APL تلف حزمة marshmallow_jsonapi. Needs marshmallow 3.x: 4.0 removed marshmallow.base, which this package imports. Its metadata declares marshmallow>=2.15.2 with no upper bound.",
+  "description": "Needs marshmallow 3.x: 4.0 removed marshmallow.base, which this package imports (ModuleNotFoundError: No module named 'marshmallow.base'). The <4 bound is ours, not upstream's: upstream declares marshmallow>=2.15.2 with no upper bound. Recorded in catalog/PINS.md; re-check when marshmallow-jsonapi declares support for 4, or after 2027-06-26.",
   "entry": "marshmallow_jsonapi_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
