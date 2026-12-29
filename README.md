@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة marshmallow_jsonapi للغة APL
 
 مكتبة marshmallow_jsonapi للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `marshmallow_jsonapi`.
